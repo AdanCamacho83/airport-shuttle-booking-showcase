@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="g3" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F766E"/>
+      <stop offset="1" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" rx="28" fill="url(#g3)"/>
+  <circle cx="280" cy="240" r="95" fill="#fff" fill-opacity="0.12"/>
+  <circle cx="500" cy="250" r="115" fill="#fff" fill-opacity="0.16"/>
+  <path d="M220 270C220 233.49 249.49 204 286 204H294C330.51 204 360 233.49 360 270V304H220V270Z" fill="#fff" fill-opacity="0.85"/>
+  <circle cx="290" cy="180" r="38" fill="#fff" fill-opacity="0.85"/>
+  <path d="M430 292C430 248.37 465.37 213 509 213H521C564.63 213 600 248.37 600 292V330H430V292Z" fill="#fff" fill-opacity="0.92"/>
+  <circle cx="515" cy="184" r="46" fill="#fff" fill-opacity="0.92"/>
+  <text x="78" y="96" fill="#CCFBF1" font-size="50" font-family="Inter, Arial, sans-serif" font-weight="700">Customer First</text>
+</svg>

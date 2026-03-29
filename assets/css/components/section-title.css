@@ -1,0 +1,11 @@
+.section-title {
+    font-size: clamp(1.6rem, 2.6vw, 2.2rem);
+    color: var(--clr-dark);
+    margin-bottom: 0.5rem;
+}
+
+.section-subtitle {
+    color: var(--clr-muted);
+    max-width: 65ch;
+    margin-bottom: 2rem;
+}

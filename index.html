@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Emirates Express | Premium Airport Shuttle</title>
+    <meta name="description" content="Emirates Express offers professional airport shuttle services with instant online booking and transparent pricing." />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="assets/css/main.css" />
+</head>
+<body>
+    <header class="site-header" id="home">
+        <div class="container header-top">
+            <a href="#home" class="brand" aria-label="Emirates Express home">
+                <span class="brand-logo" aria-hidden="true"><i class="fa-solid fa-plane-departure"></i></span>
+                <span class="brand-text">
+                    <strong>Emirates Express</strong>
+                    <small>Premium Airport Shuttle Service</small>
+                </span>
+            </a>
+
+            <div class="header-actions">
+                <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Switch color theme">
+                    <i class="fa-regular fa-moon" aria-hidden="true"></i>
+                    <span>Theme</span>
+                </button>
+
+                <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+
+        <nav class="site-nav" id="main-nav" aria-label="Main menu">
+            <div class="container">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#book-today">Book Today</a></li>
+                    <li><a href="our-services.html">Our Services</a></li>
+                    <li><a href="faqs.html">FAQs</a></li>
+                    <li><a href="about-us.html">About Us</a></li>
+                    <li><a href="pricing.html">Pricing</a></li>
+                    <li><a href="#pickup-points">Pickup Points</a></li>
+                    <li><a href="timetable.html">Timetable</a></li>
+                    <li><a href="#reviews">Reviews</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <section class="hero">
+            <div class="container hero-content">
+                <p class="tagline">Reliable · Comfortable · On Time</p>
+                <h1>Your Trusted Airport Charter Connection</h1>
+                <p>
+                    Emirates Express connects major U.S. airports with professional, secure, and comfortable shuttle services.
+                    Book your next ride in seconds.
+                </p>
+                <a href="#book-today" class="btn-primary">Book Your Shuttle</a>
+            </div>
+        </section>
+    </header>
+
+    <main>
+        <section class="booking section" id="book-today">
+            <div class="container booking-layout">
+                <div>
+                    <h2 class="section-title">Book Today</h2>
+                    <p class="section-subtitle">Choose your service and get a live estimate based on our published pricing.</p>
+
+                    <form class="booking-form booking-card" id="booking-form" novalidate>
+                        <div class="form-grid">
+                            <label>
+                                Full Name
+                                <input type="text" name="fullName" placeholder="Your full name" required />
+                            </label>
+                            <label>
+                                Email
+                                <input type="email" name="email" placeholder="name@email.com" required />
+                            </label>
+                            <label>
+                                Service Type
+                                <select name="serviceType" id="service-type" required>
+                                    <option value="">Select service</option>
+                                    <option value="charter">Private Flight (Charter)</option>
+                                    <option value="bus">Airport Bus Transfer</option>
+                                </select>
+                            </label>
+                            <label class="field-group" id="destination-field" hidden>
+                                Charter Destination
+                                <select name="flightDestination" id="flight-destination">
+                                    <option value="">Select destination</option>
+                                    <option value="central">Central District</option>
+                                    <option value="hotel">Hotel Zone</option>
+                                    <option value="business">Business District</option>
+                                    <option value="suburbs">Suburban Area</option>
+                                </select>
+                            </label>
+                            <label class="field-group" id="airport-field" hidden>
+                                Nearest Airport
+                                <select name="pickupAirport" id="pickup-airport">
+                                    <option value="">Select airport</option>
+                                    <option value="ATL">Hartsfield-Jackson Atlanta (ATL)</option>
+                                    <option value="LAX">Los Angeles International (LAX)</option>
+                                    <option value="ORD">Chicago O'Hare (ORD)</option>
+                                    <option value="JFK">John F. Kennedy New York (JFK)</option>
+                                </select>
+                            </label>
+                            <label class="field-group field-span-2" id="address-field" hidden>
+                                Pickup Address
+                                <input type="text" name="pickupAddress" id="pickup-address" placeholder="Enter any pickup address" />
+                            </label>
+                            <label>
+                                Date
+                                <input type="date" name="travelDate" id="travel-date" required />
+                            </label>
+                            <label>
+                                Time
+                                <input type="time" name="travelTime" required />
+                            </label>
+                            <label>
+                                Adults
+                                <input type="number" name="adults" id="adults" value="1" min="1" max="10" required />
+                            </label>
+                            <label>
+                                Children
+                                <input type="number" name="children" id="children" value="0" min="0" max="10" required />
+                            </label>
+                            <label>
+                                Checked Luggage
+                                <select name="checkedLuggage" id="checked-luggage" required>
+                                    <option value="0">No checked luggage</option>
+                                    <option value="1">1 suitcase</option>
+                                    <option value="2">2 suitcases</option>
+                                </select>
+                            </label>
+                            <label>
+                                Oversized Items
+                                <input type="number" name="oversizedItems" id="oversized-items" value="0" min="0" max="10" />
+                            </label>
+                            <label>
+                                Excess Bags
+                                <input type="number" name="excessBags" id="excess-bags" value="0" min="0" max="10" />
+                            </label>
+                            <label>
+                                Parking Days
+                                <input type="number" name="parkingDays" id="parking-days" value="0" min="0" max="30" />
+                            </label>
+                            <label>
+                                Locker Days
+                                <input type="number" name="lockerDays" id="locker-days" value="0" min="0" max="30" />
+                            </label>
+                            <label>
+                                Showers
+                                <input type="number" name="showers" id="showers" value="0" min="0" max="10" />
+                            </label>
+                        </div>
+
+                        <div class="booking-notes">
+                            <p>Family deals are available. Prams, pushers, portacots, and car seats travel at no extra cost.</p>
+                            <p>Assistance dogs are permitted with documentation. Other animals are not allowed.</p>
+                        </div>
+
+                        <div class="booking-actions">
+                            <button type="submit" class="btn-primary">Confirm Booking</button>
+                            <p class="form-message" id="booking-message" role="status" aria-live="polite"></p>
+                        </div>
+                    </form>
+                </div>
+
+                <aside class="fare-card booking-card" aria-label="Estimated fare summary">
+                    <h3>Estimated Fare</h3>
+                    <ul>
+                        <li><span>Adults</span><strong id="fare-adults">$0.00</strong></li>
+                        <li><span>Children</span><strong id="fare-children">$0.00</strong></li>
+                        <li><span>Checked luggage</span><strong id="fare-checked-luggage">$0.00</strong></li>
+                        <li><span>Additional luggage</span><strong id="fare-additional-luggage">$0.00</strong></li>
+                        <li><span>Airport add-ons</span><strong id="fare-addons">$0.00</strong></li>
+                    </ul>
+                    <p class="fare-total">Total: <strong id="fare-total">$0.00</strong></p>
+                    <small class="fare-note" id="fare-route-note">Select a service to see your route-based estimate.</small>
+                </aside>
+            </div>
+        </section>
+
+        <section class="logistics section" id="our-services">
+            <div class="container">
+                <h2 class="section-title">Operational Logistics</h2>
+                <p class="section-subtitle">High-performance service standards designed for modern travelers.</p>
+
+                <div class="logistics-grid">
+                    <article class="feature-card">
+                        <i class="fa-solid fa-tags"></i>
+                        <h3>Upfront Pricing</h3>
+                        <p>Know your total fare before checkout. No hidden fees, no surprises.</p>
+                    </article>
+
+                    <article class="feature-card" id="timetable">
+                        <i class="fa-solid fa-calendar-days"></i>
+                        <h3>4 Shuttles per Day / 365 Days per Year</h3>
+                        <p>Daily departures on a consistent schedule to support every travel plan.</p>
+                    </article>
+
+                    <article class="feature-card">
+                        <i class="fa-solid fa-bolt"></i>
+                        <h3>Instant Online Booking</h3>
+                        <p>Complete reservations in minutes through our streamlined booking flow.</p>
+                    </article>
+
+                    <article class="feature-card">
+                        <i class="fa-solid fa-shield-heart"></i>
+                        <h3>Your Safety Is Our Priority</h3>
+                        <p>Certified drivers, maintained fleet, and strict safety protocols on every route.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="pickup section" id="pickup-points">
+            <div class="container">
+                <h2 class="section-title">Pickup Points</h2>
+                <p class="section-subtitle">Our primary charter points across key U.S. airports.</p>
+
+                <div class="map-grid">
+                    <article class="map-card">
+                        <h3>Hartsfield-Jackson Atlanta International Airport</h3>
+                        <iframe title="Map of Hartsfield-Jackson Atlanta International Airport" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Hartsfield-Jackson%20Atlanta%20International%20Airport&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+                    </article>
+
+                    <article class="map-card">
+                        <h3>Los Angeles International Airport</h3>
+                        <iframe title="Map of Los Angeles International Airport" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Los%20Angeles%20International%20Airport&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+                    </article>
+
+                    <article class="map-card">
+                        <h3>Chicago O'Hare International Airport</h3>
+                        <iframe title="Map of Chicago O'Hare International Airport" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Chicago%20O'Hare%20International%20Airport&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+                    </article>
+
+                    <article class="map-card">
+                        <h3>John F. Kennedy International Airport, New York</h3>
+                        <iframe title="Map of John F. Kennedy International Airport" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=John%20F.%20Kennedy%20International%20Airport%20New%20York&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="values section" id="about-us">
+            <div class="container">
+                <h2 class="section-title">Our Core Values</h2>
+                <p class="section-subtitle">The principles that guide every Emirates Express journey.</p>
+
+                <div class="values-grid">
+                    <article class="value-card">
+                        <img src="assets/images/value-excellence.svg" alt="Operational excellence illustration" />
+                        <h3>Operational Excellence</h3>
+                        <p>We run disciplined operations with continuous quality checks to deliver an exceptional travel experience.</p>
+                    </article>
+
+                    <article class="value-card">
+                        <img src="assets/images/value-integrity.svg" alt="Trust and integrity illustration" />
+                        <h3>Integrity & Trust</h3>
+                        <p>We communicate clearly, price transparently, and keep our promises to travelers and partners.</p>
+                    </article>
+
+                    <article class="value-card">
+                        <img src="assets/images/value-customer.svg" alt="Customer-first service illustration" />
+                        <h3>Customer-First Service</h3>
+                        <p>Every route, schedule, and interaction is designed around comfort, reliability, and customer satisfaction.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="reviews section" id="reviews">
+            <div class="container">
+                <h2 class="section-title">Traveler Reviews</h2>
+                <p class="section-subtitle">Real feedback from passengers using our airport charter routes.</p>
+                <div class="reviews-grid" id="reviews-list" aria-live="polite"></div>
+            </div>
+        </section>
+
+        <section class="quick-info section" id="pricing">
+            <div class="container quick-info-grid">
+                <article>
+                    <h3>Pricing</h3>
+                    <p>Flexible fare plans for solo travelers, families, and business groups.</p>
+                    <p><a href="pricing.html" class="btn-primary">View Pricing</a></p>
+                </article>
+                <article>
+                    <h3>FAQs</h3>
+                    <p>Clear answers about baggage, schedules, boarding, and cancellation policy.</p>
+                    <p><a href="faqs.html" class="btn-primary">View FAQs</a></p>
+                    <p><a href="faqs.html?q=where-can-i-purchase-the-paky-express-bus-tickets">Ticket purchase help</a></p>
+                    <p><a href="faqs.html?q=how-much-luggage-can-i-take">Luggage policy</a></p>
+                    <p><a href="faqs.html?q=what-happens-if-i-miss-the-bus-that-i-was-booked-on">Missed bus policy</a></p>
+                </article>
+                <article>
+                    <h3>Book Today</h3>
+                    <p>Reserve now and receive instant trip confirmation by email.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <h4>Emirates Express</h4>
+                <p>Premium airport charter and shuttle transportation service.</p>
+                <nav class="footer-legal-links" aria-label="Legal links">
+                    <a href="terms-and-conditions.html">Terms and Conditions</a>
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                    <a href="refund-policy.html">Refund Policy</a>
+                    <a href="cookie-policy.html">Cookie Policy</a>
+                </nav>
+                <p class="footer-credit">Created by Adán Camacho.</p>
+            </div>
+            <div>
+                <h4>Contact</h4>
+                <ul class="footer-contact-list">
+                    <li>
+                        <a href="tel:+13125555111" class="footer-contact-item">
+                            <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                            <span>312 5555 111</span>
+                        </a>
+                    </li>
+                    <li class="footer-contact-item">
+                        <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                        <span>000 W Ma St, Chicago, IL</span>
+                    </li>
+                    <li>
+                        <a href="mailto:contact@emirates-express.com" class="footer-contact-item">
+                            <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                            <span>contact@emirates-express.com</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>© 2026 Emirates Express. All rights reserved.</p>
+            <nav class="footer-quick-links" aria-label="Quick links">
+                <a href="index.html" class="is-active" aria-current="page">Home</a>
+                <a href="about-us.html">About Us</a>
+                <a href="our-services.html">Our Services</a>
+                <a href="pricing.html">Pricing</a>
+                <a href="timetable.html">Timetable</a>
+                <a href="faqs.html">FAQs</a>
+            </nav>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

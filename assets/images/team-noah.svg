@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="520" viewBox="0 0 640 520" fill="none">
+  <defs>
+    <linearGradient id="t2" x1="0" y1="0" x2="640" y2="520" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7F1D1D"/>
+      <stop offset="1" stop-color="#DC2626"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="520" rx="28" fill="url(#t2)"/>
+  <circle cx="320" cy="192" r="92" fill="#FFF1F2" fill-opacity="0.93"/>
+  <path d="M196 392C196 328.487 247.487 277 311 277H329C392.513 277 444 328.487 444 392V434H196V392Z" fill="#FECDD3" fill-opacity="0.94"/>
+  <rect x="242" y="114" width="160" height="44" rx="18" fill="#FCA5A5"/>
+  <text x="52" y="474" fill="#FEE2E2" font-size="38" font-family="Inter, Arial, sans-serif" font-weight="700">Noah Bennett</text>
+</svg>

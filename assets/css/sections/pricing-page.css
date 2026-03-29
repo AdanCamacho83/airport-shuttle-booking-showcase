@@ -1,0 +1,176 @@
+.pricing-hero {
+    padding-bottom: 3.5rem;
+}
+
+.pricing-intro {
+    background: var(--clr-surface);
+}
+
+.pricing-intro-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.pricing-highlight-card,
+.pricing-table-card,
+.baggage-card,
+.extra-card {
+    background: var(--clr-surface);
+    border: 1px solid var(--clr-border);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-card);
+}
+
+.pricing-highlight-card {
+    padding: 1.15rem;
+}
+
+.pricing-highlight-card i {
+    font-size: 1.4rem;
+    color: var(--clr-primary);
+    margin-bottom: 0.55rem;
+}
+
+.pricing-highlight-card h3,
+.baggage-card h3,
+.extra-card h3 {
+    color: var(--clr-dark);
+    margin-bottom: 0.45rem;
+}
+
+.pricing-highlight-card p,
+.pricing-copy,
+.extra-card p {
+    color: var(--clr-muted);
+}
+
+.pricing-block {
+    background: var(--clr-bg);
+}
+
+.pricing-block.alt {
+    background: linear-gradient(180deg, rgba(30, 64, 175, 0.08), transparent 68%);
+}
+
+.pricing-grid {
+    display: grid;
+    grid-template-columns: 0.92fr 1.08fr;
+    gap: 1.2rem;
+    align-items: start;
+}
+
+.pricing-grid.reverse {
+    grid-template-columns: 1.08fr 0.92fr;
+}
+
+.pricing-media img,
+.extra-card img {
+    width: 100%;
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--clr-border);
+    box-shadow: var(--shadow-soft);
+}
+
+.pricing-table-card,
+.baggage-card,
+.extra-card {
+    padding: 1rem;
+}
+
+.pricing-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.pricing-table th,
+.pricing-table td {
+    padding: 0.82rem 0.7rem;
+    text-align: left;
+    border-bottom: 1px solid var(--clr-border);
+}
+
+.pricing-table th {
+    color: var(--clr-dark);
+    font-size: 0.92rem;
+}
+
+.pricing-table td {
+    color: var(--clr-text);
+    font-size: 0.95rem;
+}
+
+.baggage-card {
+    margin-top: 1rem;
+}
+
+.baggage-card ul,
+.extra-card ul {
+    display: grid;
+    gap: 0.5rem;
+}
+
+.baggage-card li,
+.extra-card li {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    color: var(--clr-text);
+    border-bottom: 1px dashed var(--clr-border);
+    padding-bottom: 0.45rem;
+}
+
+.pricing-copy {
+    margin-top: 1rem;
+}
+
+.pricing-extras {
+    background: var(--clr-surface);
+}
+
+.extras-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.pickup-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin-top: 0.7rem;
+}
+
+.pickup-tags span {
+    display: inline-flex;
+    align-items: center;
+    border: 1px solid var(--clr-border);
+    background: var(--clr-bg);
+    color: var(--clr-text);
+    border-radius: 999px;
+    padding: 0.42rem 0.72rem;
+    font-size: 0.88rem;
+}
+
+@media (max-width: 980px) {
+    .pricing-intro-grid,
+    .pricing-grid,
+    .pricing-grid.reverse,
+    .extras-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 640px) {
+    .pricing-table th,
+    .pricing-table td {
+        padding-inline: 0.45rem;
+        font-size: 0.88rem;
+    }
+
+    .baggage-card li,
+    .extra-card li {
+        flex-direction: column;
+        gap: 0.2rem;
+    }
+}

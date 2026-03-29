@@ -1,0 +1,28 @@
+.legal-hero {
+    padding-bottom: 3.4rem;
+}
+
+.legal-section {
+    background: var(--clr-bg);
+}
+
+.legal-layout {
+    display: grid;
+    gap: 1rem;
+}
+
+.legal-card {
+    background: var(--clr-surface);
+    border: 1px solid var(--clr-border);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-card);
+    padding: 1.15rem;
+}
+
+.legal-card p {
+    color: var(--clr-muted);
+}
+
+.legal-card p + p {
+    margin-top: 0.65rem;
+}

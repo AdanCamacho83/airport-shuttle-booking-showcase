@@ -1,0 +1,29 @@
+.pickup {
+    background: var(--clr-bg);
+}
+
+.map-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.map-card {
+    overflow: hidden;
+}
+
+.map-card h3 {
+    padding: 1rem 1rem 0.8rem;
+}
+
+.map-card iframe {
+    width: 100%;
+    min-height: 260px;
+    border: 0;
+}
+
+@media (max-width: 860px) {
+    .map-grid {
+        grid-template-columns: 1fr;
+    }
+}

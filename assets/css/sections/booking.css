@@ -1,0 +1,149 @@
+.booking {
+    background: var(--clr-surface);
+}
+
+.booking-layout {
+    display: grid;
+    grid-template-columns: 1.35fr 0.85fr;
+    gap: 1rem;
+    align-items: start;
+}
+
+.booking-card {
+    background: var(--clr-surface);
+    border: 1px solid var(--clr-border);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-card);
+}
+
+.booking-form {
+    padding: 1.3rem;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.9rem;
+}
+
+.field-span-2 {
+    grid-column: span 2;
+}
+
+.field-group[hidden] {
+    display: none;
+}
+
+.booking-form label {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    color: var(--clr-dark);
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.booking-form input,
+.booking-form select {
+    width: 100%;
+    border: 1px solid var(--clr-border);
+    background: var(--clr-bg);
+    color: var(--clr-text);
+    border-radius: 0.65rem;
+    padding: 0.68rem 0.78rem;
+}
+
+.booking-notes {
+    margin-top: 1rem;
+    padding: 0.9rem 1rem;
+    border-radius: var(--radius-sm);
+    border: 1px dashed var(--clr-border);
+    background: var(--clr-bg);
+}
+
+.booking-notes p {
+    color: var(--clr-muted);
+    font-size: 0.88rem;
+}
+
+.booking-notes p + p {
+    margin-top: 0.35rem;
+}
+
+.booking-actions {
+    margin-top: 1rem;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+}
+
+.form-message {
+    color: var(--clr-muted);
+    font-size: 0.9rem;
+}
+
+.form-message.is-success {
+    color: #16a34a;
+}
+
+.form-message.is-error {
+    color: #dc2626;
+}
+
+.fare-card {
+    padding: 1.3rem;
+}
+
+.fare-card h3 {
+    margin-bottom: 0.6rem;
+    color: var(--clr-dark);
+}
+
+.fare-card ul {
+    display: flex;
+    flex-direction: column;
+    gap: 0.46rem;
+}
+
+.fare-card li {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    color: var(--clr-text);
+    border-bottom: 1px dashed var(--clr-border);
+    padding-bottom: 0.42rem;
+}
+
+.fare-total {
+    margin-top: 0.75rem;
+    font-size: 1.05rem;
+    color: var(--clr-dark);
+}
+
+.fare-total strong {
+    color: var(--clr-primary);
+}
+
+.fare-note {
+    margin-top: 0.45rem;
+    display: inline-block;
+    color: var(--clr-muted);
+    font-size: 0.78rem;
+}
+
+@media (max-width: 980px) {
+    .booking-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 680px) {
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .field-span-2 {
+        grid-column: auto;
+    }
+}

@@ -1,0 +1,193 @@
+.timetable-hero {
+    padding-bottom: 3.5rem;
+}
+
+.timetable-intro {
+    background: var(--clr-surface);
+}
+
+.timetable-layout {
+    display: grid;
+    grid-template-columns: 1.02fr 0.98fr;
+    gap: 1.25rem;
+    align-items: center;
+}
+
+.timetable-media img {
+    width: 100%;
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--clr-border);
+    box-shadow: var(--shadow-soft);
+}
+
+.timetable-copy {
+    color: var(--clr-muted);
+    margin-top: 0.6rem;
+}
+
+.timetable-highlights {
+    margin-top: 0.85rem;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.65rem;
+}
+
+.timetable-highlights li {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: rgba(30, 64, 175, 0.07);
+    border: 1px solid var(--clr-border);
+    border-radius: var(--radius-sm);
+    padding: 0.62rem 0.7rem;
+    color: var(--clr-text);
+}
+
+.timetable-highlights i {
+    color: var(--clr-primary);
+}
+
+.departure-board {
+    background: linear-gradient(180deg, rgba(30, 64, 175, 0.1), transparent 82%), var(--clr-surface);
+}
+
+.table-wrap {
+    overflow-x: auto;
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--clr-border);
+    box-shadow: var(--shadow-card);
+    background: var(--clr-bg);
+}
+
+.timetable-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 760px;
+}
+
+.timetable-table thead {
+    background: #0f172a;
+}
+
+.timetable-table th {
+    color: #e2e8f0;
+    text-align: left;
+    font-size: 0.88rem;
+    letter-spacing: 0.01em;
+    font-weight: 700;
+    padding: 0.85rem;
+}
+
+.timetable-table td {
+    border-top: 1px solid var(--clr-border);
+    padding: 0.85rem;
+    vertical-align: top;
+}
+
+.airport-cell {
+    min-width: 220px;
+}
+
+.airport-name {
+    display: block;
+    font-weight: 700;
+    color: var(--clr-text);
+}
+
+.airport-code {
+    display: inline-block;
+    margin-top: 0.28rem;
+    padding: 0.15rem 0.5rem;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    border: 1px solid rgba(37, 99, 235, 0.25);
+    background: rgba(30, 64, 175, 0.08);
+    color: var(--clr-primary);
+    font-weight: 600;
+}
+
+.time-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.time-pill {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 2rem;
+    padding: 0.36rem 0.62rem;
+    border-radius: 999px;
+    border: 1px solid var(--clr-border);
+    background: var(--clr-surface);
+    color: var(--clr-text);
+    font-size: 0.82rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.departure-count {
+    font-weight: 700;
+    color: var(--clr-primary);
+}
+
+.route-overview {
+    margin-top: 1rem;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0.85rem;
+}
+
+.route-card {
+    background: var(--clr-bg);
+    border: 1px solid var(--clr-border);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-card);
+    padding: 0.8rem;
+}
+
+.route-card h3 {
+    margin: 0;
+    font-size: 0.95rem;
+}
+
+.route-card p {
+    margin: 0.35rem 0 0;
+    color: var(--clr-muted);
+    font-size: 0.85rem;
+}
+
+.route-card .load {
+    margin-top: 0.6rem;
+    height: 0.42rem;
+    border-radius: 999px;
+    background: rgba(148, 163, 184, 0.25);
+    overflow: hidden;
+}
+
+.route-card .load span {
+    display: block;
+    height: 100%;
+    background: linear-gradient(90deg, #1d4ed8, #60a5fa);
+}
+
+@media (max-width: 980px) {
+    .timetable-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .route-overview {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 640px) {
+    .timetable-highlights {
+        grid-template-columns: 1fr;
+    }
+
+    .route-overview {
+        grid-template-columns: 1fr;
+    }
+}

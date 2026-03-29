@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="620" viewBox="0 0 960 620" fill="none">
+  <defs>
+    <linearGradient id="missionBg" x1="0" y1="0" x2="960" y2="620" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7F1D1D"/>
+      <stop offset="1" stop-color="#DC2626"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="620" rx="34" fill="url(#missionBg)"/>
+  <rect x="162" y="124" width="636" height="372" rx="28" fill="#fff" fill-opacity="0.11"/>
+  <path d="M280 356L390 250L500 328L648 220" stroke="#FFE4E6" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M620 202H680V262" stroke="#FFE4E6" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="86" y="100" fill="#FEE2E2" font-size="56" font-family="Inter, Arial, sans-serif" font-weight="700">Our Mission</text>
+  <text x="86" y="540" fill="#FEE2E2" font-size="30" font-family="Inter, Arial, sans-serif">Reliable service, fair pricing, and comfort at every stage.</text>
+</svg>

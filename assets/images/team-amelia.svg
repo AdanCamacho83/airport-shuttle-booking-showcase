@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="520" viewBox="0 0 640 520" fill="none">
+  <defs>
+    <linearGradient id="t1" x1="0" y1="0" x2="640" y2="520" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1E3A8A"/>
+      <stop offset="1" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="520" rx="28" fill="url(#t1)"/>
+  <circle cx="320" cy="192" r="92" fill="#F8FAFC" fill-opacity="0.92"/>
+  <path d="M196 392C196 328.487 247.487 277 311 277H329C392.513 277 444 328.487 444 392V434H196V392Z" fill="#E2E8F0" fill-opacity="0.92"/>
+  <path d="M252 168C252 129.34 283.34 98 322 98C360.66 98 392 129.34 392 168V182H252V168Z" fill="#BFDBFE"/>
+  <text x="48" y="474" fill="#BFDBFE" font-size="38" font-family="Inter, Arial, sans-serif" font-weight="700">Amelia Carter</text>
+</svg>

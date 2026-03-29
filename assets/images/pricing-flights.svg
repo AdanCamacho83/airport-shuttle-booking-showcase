@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="620" viewBox="0 0 960 620" fill="none">
+  <defs>
+    <linearGradient id="pricingFlightsBg" x1="0" y1="0" x2="960" y2="620" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1E3A8A"/>
+      <stop offset="1" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="620" rx="34" fill="url(#pricingFlightsBg)"/>
+  <circle cx="760" cy="138" r="128" fill="#ffffff" fill-opacity="0.08"/>
+  <path d="M134 334L548 252L670 197L796 212L708 266L591 292L676 343L632 362L516 325L300 350L230 416L174 420L234 350L114 344L134 334Z" fill="#E2E8F0"/>
+  <rect x="116" y="116" width="174" height="70" rx="20" fill="#BFDBFE" fill-opacity="0.25"/>
+  <text x="142" y="162" fill="#DBEAFE" font-size="40" font-family="Inter, Arial, sans-serif" font-weight="700">USD</text>
+  <text x="72" y="542" fill="#DBEAFE" font-size="30" font-family="Inter, Arial, sans-serif">Charter fares by destination, passenger type, and baggage.</text>
+</svg>

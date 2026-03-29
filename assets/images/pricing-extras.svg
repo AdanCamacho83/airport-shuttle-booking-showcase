@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="620" viewBox="0 0 960 620" fill="none">
+  <defs>
+    <linearGradient id="pricingExtrasBg" x1="0" y1="0" x2="960" y2="620" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7F1D1D"/>
+      <stop offset="1" stop-color="#DC2626"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="620" rx="34" fill="url(#pricingExtrasBg)"/>
+  <rect x="138" y="136" width="210" height="302" rx="22" fill="#ffffff" fill-opacity="0.14"/>
+  <rect x="396" y="136" width="210" height="302" rx="22" fill="#ffffff" fill-opacity="0.14"/>
+  <rect x="654" y="136" width="168" height="302" rx="22" fill="#ffffff" fill-opacity="0.14"/>
+  <circle cx="243" cy="220" r="46" fill="#FEE2E2"/>
+  <rect x="206" y="290" width="74" height="94" rx="18" fill="#FEE2E2"/>
+  <rect x="454" y="186" width="92" height="124" rx="18" fill="#FEE2E2"/>
+  <path d="M712 228H764" stroke="#FEE2E2" stroke-width="18" stroke-linecap="round"/>
+  <path d="M738 202V254" stroke="#FEE2E2" stroke-width="18" stroke-linecap="round"/>
+  <text x="72" y="536" fill="#FEE2E2" font-size="30" font-family="Inter, Arial, sans-serif">Add-ons, lockers, parking, and luggage policies.</text>
+</svg>

@@ -1,0 +1,28 @@
+.hero {
+    padding: 4.25rem 0 5rem;
+}
+
+.hero-content {
+    max-width: 760px;
+}
+
+.hero .tagline {
+    color: #fecaca;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-weight: 700;
+    font-size: 0.78rem;
+    margin-bottom: 0.7rem;
+}
+
+.hero h1 {
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    line-height: 1.1;
+    margin-bottom: 0.85rem;
+}
+
+.hero p {
+    color: #e2e8f0;
+    max-width: 60ch;
+    margin-bottom: 1.3rem;
+}

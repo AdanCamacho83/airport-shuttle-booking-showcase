@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="620" viewBox="0 0 960 620" fill="none">
+  <defs>
+    <linearGradient id="charterServiceBg" x1="0" y1="0" x2="960" y2="620" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1E3A8A"/>
+      <stop offset="1" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="620" rx="34" fill="url(#charterServiceBg)"/>
+  <circle cx="740" cy="140" r="130" fill="#ffffff" fill-opacity="0.08"/>
+  <path d="M150 330L560 250L680 198L790 212L708 264L590 292L680 340L634 360L516 324L300 352L232 416L176 420L238 350L126 344L150 330Z" fill="#E2E8F0"/>
+  <rect x="300" y="232" width="140" height="26" rx="8" fill="#BFDBFE"/>
+  <text x="72" y="104" fill="#BFDBFE" font-size="56" font-family="Inter, Arial, sans-serif" font-weight="700">Private Charters</text>
+  <text x="72" y="550" fill="#DBEAFE" font-size="30" font-family="Inter, Arial, sans-serif">Flexible scheduling and premium flight comfort.</text>
+</svg>

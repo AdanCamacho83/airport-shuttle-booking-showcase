@@ -1,0 +1,34 @@
+.values {
+    background: var(--clr-surface);
+}
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.value-card img {
+    border-radius: var(--radius-sm);
+    width: 100%;
+    margin-bottom: 0.8rem;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+}
+
+.quick-info {
+    padding-top: 0;
+}
+
+.quick-info-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+@media (max-width: 980px) {
+    .values-grid,
+    .quick-info-grid {
+        grid-template-columns: 1fr;
+    }
+}
